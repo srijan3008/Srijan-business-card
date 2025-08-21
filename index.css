@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playwrite AU QLD', cursive;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#root {
+    background-color: #1a1a2e;
+    border-radius: 20px;
+    padding: 40px 30px;
+    max-width: 380px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    color: white;
+}
+
+/* Header Styles */
+header {
+    margin-bottom: 30px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+header h2 {
+    font-size: 16px;
+    color: #bdc3c7;
+    margin-bottom: 8px;
+    font-weight: 300;
+}
+
+header a {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Button Styles */
+header button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: inherit;
+}
+
+header button:first-of-type {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+}
+
+header button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+header button i {
+    margin-left: 5px;
+}
+
+/* Main Content Styles */
+main {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+main h1 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+main p {
+    color: #bdc3c7;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+main ul {
+    color: #bdc3c7;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+main li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Footer Styles */
+footer {
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+}
+
+footer div {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer a {
+    color: #7f8c8d;
+    font-size: 24px;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #3498db;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    #root {
+        margin: 10px;
+        padding: 30px 20px;
+    }
+    
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    header h1 {
+        font-size: 24px;
+    }
+    
+    header button {
+        padding: 10px 15px;
+        font-size: 13px;
+        margin: 5px 3px;
+    }
+}
